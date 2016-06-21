@@ -1,7 +1,7 @@
 
 ***
-Intro
-  German Manual
-  Engish Manual
+Intro,
+  German Manual,
+  Engish Manual,
 
 ***
