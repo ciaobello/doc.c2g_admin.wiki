@@ -1,6 +1,6 @@
 
 ***
-[Intro c2g_admin](#)
+[Intro c2g_admin](home)
 
    [German](deutsch)
    
