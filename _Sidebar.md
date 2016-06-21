@@ -2,8 +2,8 @@
 ***
 [Intro c2g_admin](#)
 
-   [German](#)
+   [German](deutsch)
    
-   [English](#)
+   [English](english)
 
 ***
